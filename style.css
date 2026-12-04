@@ -1,73 +1,238 @@
+
 :root {
     --color-crema: #F4EFE6;
     --color-tinta: #24231F;
     --color-vino: #743B46;
     --color-oliva: #829078;
     --color-ocre: #C8A977;
+    --color-nav-foot: #D9CECB;
 
     --font-titulo: 'EB Garamond', serif;
     --font-subtitulo: 'Cormorant Garamond', serif;
 }
 
+* {
+    box-sizing: border-box;
+}
+
+
+
 body {
+    margin: 0;
     background-color: var(--color-crema);
     color: var(--color-tinta);
-}
-
-.marca-subtitulo {
-    color: var(--color-vino);
-}
-
-#footer h4 {
-    color: var(--color-vino);
-}
-
-.btn-personalizado {
-    background-color: var(--color-oliva);
-    color: var(--color-crema);
-    border: 1px solid var(--color-oliva);
-    padding: 10px 22px;
-    border-radius: 30px;
-    transition: all 0.3s ease;
-}
-
-.btn-personalizado:hover {
-    background-color: var(--color-vino);
-    color: var(--color-crema);
-    border-color: var(--color-vino);
-}
-
-.marca-titulo,
-#footer h5,
-#footer h4 {
-    font-family: var(--font-titulo);
-    font-weight: 700;
-}
-
-.marca-subtitulo {
     font-family: var(--font-subtitulo);
 }
 
 #navbar {
-    padding-bottom: 0;
+    position: sticky;
+    top: 0;
+    z-index: 1030;
+    background-color: var(--color-nav-foot);
 }
 
-.linea-navbar {
-    margin: 0 0 16px;
+.hero {
+    min-height: 100vh;
+    padding-top: 35px;
+    padding-bottom: 25px;
 }
 
-.linea-editorial {
-    display: block;
+/* encabezado editorial */
+
+.hero-header {
     width: 100%;
-    border: none;
-    border-top: 3px solid var(--color-tinta);
-    opacity: 1;
 }
 
-.linea-footer {
-    margin: 0 0 4px;
+.header-top {
+    font-family: var(--font-titulo);
+    font-size: 12px;
+    font-weight: 700;
+    border-bottom: 5px double var(--color-tinta);
+    padding-bottom: 5px;
 }
 
-#footer .linea-editorial:not(.linea-footer) {
-    margin: 24px 0;
+.edition {
+    color: #77716C;
+    font-size: 15px;
+}
+
+.header-title {
+    text-align: center;
+    padding: 10px 0;
+    border-bottom: 5px double var(--color-tinta);
+}
+
+.header-title h1 {
+    margin: 0;
+    font-family: var(--font-titulo);
+    font-size: clamp(23px, 3vw, 38px);
+    font-weight: 800;
+}
+
+.header-bottom {
+    font-family: var(--font-titulo);
+    font-size: 11px;
+    font-weight: 700;
+}
+
+/* frase editorial */
+
+.hero-quote {
+    text-align: center;
+    margin: 5px 0 42px;
+}
+
+.hero-quote p {
+    margin: 0;
+    font-family: var(--font-subtitulo);
+    font-size: 22px;
+    font-style: italic;
+    color: var(--color-vino);
+}
+
+/* Contenido principal */
+
+.hero-content {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.hero-label {
+    font-family: var(--font-subtitulo);
+    font-size: 21px;
+    color: var(--color-vino);
+    margin-bottom: 18px;
+}
+
+.hero-content h2 {
+    font-family: var(--font-titulo);
+    font-size: clamp(30px, 4vw, 43px);
+    font-weight: 500;
+    line-height: 1.08;
+}
+
+.hero-content h2 span {
+    display: block;
+    color: var(--color-vino);
+}
+
+.hero-description {
+    font-family: var(--font-subtitulo);
+    font-size: 18px;
+    margin-top: 10px;
+}
+
+
+.hero-button {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 11px 27px;
+    background-color: var(--color-oliva);
+    color: var(--color-crema);
+    border: 1px solid var(--color-tinta);
+    border-radius: 10px;
+    font-family: var(--font-titulo);
+    font-size: 17px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.hero-button:hover {
+    background-color: var(--color-vino);
+    color: var(--color-crema);
+    transform: translateY(-3px);
+}
+
+/*mini footer del hero*/
+.hero-footer {
+    margin-top: 40px;
+    padding-top: 10px;
+    border-top: 2px solid var(--color-tinta);
+    font-family: var(--font-titulo);
+    font-size: 15px;
+    font-weight: 700;
+}
+
+.footer-center {
+    color: var(--color-vino);
+    font-family: var(--font-subtitulo);
+    font-size: 18px;
+    font-weight: 500;
+}
+
+
+/* Proyectos */
+
+.proyecto {
+    min-height: 180px;
+    padding: 30px 15px;
+    border-bottom: 5px double var(--color-tinta);
+}
+
+.proyectos {
+    padding: 40px 0 60px;
+}
+
+.proyectos > .container-fluid {
+    padding-left: 5%;
+    padding-right: 5%;
+}
+
+/* Encabezado editorial */
+
+.proyectos-intro {
+    border-bottom: 5px double var(--color-tinta);
+    padding-bottom: 25px;
+    margin-bottom: 35px;
+}
+
+.proyectos-intro span {
+    display: block;
+    color: var(--color-vino);
+    font-family: var(--font-subtitulo);
+    font-size: 21px;
+    margin-bottom: 10px;
+}
+
+.proyectos-intro h2 {
+    color: var(--color-tinta);
+    font-family: var(--font-titulo);
+    font-size: clamp(32px, 4vw, 43px);
+    font-weight: 500;
+    margin: 0;
+}
+
+.proyectos-intro p {
+    color: var(--color-tinta);
+    font-family: var(--font-subtitulo);
+    font-size: 18px;
+    line-height: 1.5;
+    max-width: 650px;
+    margin: 0;
+}
+.proyecto-imagen {
+    display: flex;
+    align-items: center;
+}
+
+.proyecto-imagen img {
+    display: block;
+    width: 210px;
+    height: 110px;
+    object-fit: cover;
+    border: 1px solid var(--color-tinta);
+    background-color: #D9D9D9;
+    transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.proyecto-imagen img:hover {
+    transform: translateY(-6px) scale(1.04);
+    box-shadow: 5px 7px 0 var(--color-ocre);
+}
+
+
+.proyecto:nth-of-type(even) .proyecto-imagen {
+    justify-content: flex-end;
 }
