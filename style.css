@@ -163,7 +163,7 @@ body {
 }
 
 
-/* Proyectos */
+/* proyectos */
 
 .proyecto {
     min-height: 180px;
@@ -180,7 +180,7 @@ body {
     padding-right: 5%;
 }
 
-/* Encabezado editorial */
+/* encabezado editorial */
 
 .proyectos-intro {
     border-bottom: 5px double var(--color-tinta);
@@ -196,11 +196,11 @@ body {
     margin-bottom: 10px;
 }
 
-.proyectos-intro h2 {
+.proyectos-intro h1 {
     color: var(--color-tinta);
     font-family: var(--font-titulo);
-    font-size: clamp(32px, 4vw, 43px);
-    font-weight: 500;
+    font-size: clamp(23px, 3vw, 38px);
+    font-weight: 800;
     margin: 0;
 }
 
@@ -235,4 +235,97 @@ body {
 
 .proyecto:nth-of-type(even) .proyecto-imagen {
     justify-content: flex-end;
+}
+
+/*sobre mí*/
+
+.sobre-mi {
+    padding: 40px 0 30px;
+}
+
+.sobre-encabezado span {
+    display: block;
+    color: var(--color-vino);
+    font-family: var(--font-subtitulo);
+    font-size: 21px;
+    font-weight: 600;
+    margin-bottom: 18px;
+}
+
+.sobre-encabezado h2 {
+    color: var(--color-tinta);
+    font-family: var(--font-titulo);
+    font-size: clamp(32px, 4vw, 43px);
+    font-weight: 700;
+    margin: 0;
+}
+.sobre-presentacion {
+    padding: 25px 0 35px;
+    border-bottom: 1px solid var(--color-tinta);
+}
+
+.sobre-descripcion {
+    max-width: 600px;
+    font-family: var(--font-subtitulo);
+    font-size: 20px;
+    line-height: 1.4;
+    margin: 0;
+}
+
+.sobre-frase {
+    color: var(--color-vino);
+    font-family: var(--font-subtitulo);
+    font-size: 22px;
+    font-style: italic;
+    text-align: right;
+    margin: 0;
+}
+.sobre-descripcion {
+    width: 100%;
+    max-width: none;
+    text-align: justify;
+    margin: 0 auto;
+}
+
+.sobre-frase {
+    width: 100%;
+    text-align: center;
+    margin: 25px auto 0;
+}
+/* Cuadrícula Sobre mí */
+.sobre-cuadricula {
+    margin-top: 35px;
+    padding-top: 30px;
+    border-top: 5px double var(--color-tinta);
+}
+
+.sobre-bloque {
+    padding: 25px 30px;
+    border-bottom: 1px solid var(--color-tinta);
+}
+
+.sobre-bloque span {
+    display: block;
+    color: var(--color-vino);
+    font-family: var(--font-subtitulo);
+    font-size: 17px;
+    font-weight: 600;
+    margin-bottom: 12px;
+}
+
+.sobre-bloque h3 {
+    color: var(--color-tinta);
+    font-family: var(--font-titulo);
+    font-size: 30px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.sobre-bloque p {
+    color: var(--color-tinta);
+    font-family: var(--font-subtitulo);
+    font-size: 18px;
+    line-height: 1.5;
+    margin: 0;
+    text-align: justify;
 }
